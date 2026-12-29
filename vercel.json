@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/j/:p*","destination":"/api/j?p=:p*"},{"source":"/jm/:p*","destination":"/api/j?m=1&p=:p*"}]}
