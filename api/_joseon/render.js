@@ -23,7 +23,7 @@ async function render(p,tall){
   if(sel){const s=S[sel];
     put('hl_'+sel,mx+meta.pos['hl_'+sel][0],my+meta.pos['hl_'+sel][1]);put('name_'+sel,mx+160,my+946);put('st_'+s.v,mx+160,my+996);
     put('win',wx,wy);put('title_'+sel,wx+240,wy);put('bar_'+s.v,wx+180,wy+140);
-    s.lv.forEach((k,n)=>put(`lv${n}_${k}`,wx+30+n*272,wy+456));put('clan_'+sel,wx+846,wy+456);
+    s.lv.forEach((k,n)=>put(`lv${n}_${k}`,wx+30+n*272,wy+456));put('clan_'+(s.v<0?'kr':sel),wx+846,wy+456);
   }
   return sharp({create:{width:W,height:H,channels:3,background:'#0b0b0b'}}).composite(l).png({palette:true,quality:92,effort:4}).toBuffer();
 }
